@@ -1,0 +1,33 @@
+{
+  "expo": {
+    "name": "PawNotes",
+    "slug": "pawnotes-mobile",
+    "scheme": "pawnotes",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSCameraUsageDescription": "PawNotes uses your camera to add visit photos to reports.",
+        "NSPhotoLibraryUsageDescription": "PawNotes uses your photo library to attach visit photos.",
+        "NSMicrophoneUsageDescription": "PawNotes uses your microphone to record visit notes."
+      },
+      "bundleIdentifier": "com.anonymous.pawnotes-mobile"
+    },
+    "android": {
+      "permissions": [
+        "CAMERA",
+        "RECORD_AUDIO",
+        "READ_MEDIA_IMAGES",
+        "CAMERA",
+        "RECORD_AUDIO",
+        "READ_MEDIA_IMAGES"
+      ],
+      "package": "com.anonymous.pawnotesmobile"
+    },
+    "plugins": [
+      "expo-asset"
+    ]
+  }
+}
